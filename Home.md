@@ -59,7 +59,7 @@ Of course, you might want to make different choices:
 
 ## Run automated tests across multiple browsers in parallel on Sauce Labs
 
-When you've got your local environment set up, the next stage is to get your tests running on the Sauce Lab servers, rather than locally. This step is fairly easy — you just need to create a driver object to run the test(s) in the same way as you do for local tests, but additionally pass it:
+When you've got your local environment set up, the next stage is to get your tests [running on the Sauce Lab servers](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Cross_browser_testing/Your_own_automation_environment#Sauce_Labs), rather than locally. This step is fairly easy — you just need to create a driver object to run the test(s) in the same way as you do for local tests, but additionally pass it:
 
 * A capabilities object containing details of the browser/OS-combination you want to run your test(s) on.
 * The URL of the Sauce Labs server where the test(s) will be run.
