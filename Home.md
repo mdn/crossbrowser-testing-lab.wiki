@@ -16,9 +16,14 @@ This document provides guidance and links to further information on:
 
 ## Get acquainted with cross-browser testing best practices
 
-Before you start doing automated testing, you need to understand why it is so important. If you're not already sold on why it is needed, read the business case — [Make the Web work for everyone](https://hacks.mozilla.org/2016/07/make-the-web-work-for-everyone/).
+Before you start doing automated testing, you need to understand why it is so important. If you're not already sold on why it is needed, read the business case — [Make the Web work for everyone](https://hacks.mozilla.org/2016/07/make-the-web-work-for-everyone/). In short, cross-browser compatibility:
 
-Next, you should consider how you can fit cross browser testing into your workflow. Our [Workflows for cross-browser testing](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Cross_browser_testing/Introduction#Workflows_for_cross_browser_testing) provides advice on how to fit it in.
+* improves overall accessibility, opening up your apps to a lot more customers than just supporting one browser.
+* is a lot easier to fix if considered at the start of the project.
+* is not as hard as it looks.
+* improves your skills; it is the mark of a true web crafts person.
+
+You should first consider how you can fit cross browser testing into your workflow. Our [Workflows for cross-browser testing](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Cross_browser_testing/Introduction#Workflows_for_cross_browser_testing) provides advice on how to fit it in.
 
 You should work out what your target audience is, what browsers they are using, and therefore what browsers you should test in — see [Gotta test 'em all?](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Cross_browser_testing/Testing_strategies#Gotta_test_%27em_all)
 
@@ -34,7 +39,7 @@ Finally, there are many operations you'll want to perform on your codebase to ch
 
 It is possible to set up your own manual testing facilities for a number of browsers and devices (see [Putting together a testing lab](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Cross_browser_testing/Testing_strategies#Putting_together_a_testing_lab)), but especially as the number of browser and device combinations increases, this becomes time consuming and difficult to scale.
 
-What you need is a professional tool that abstracts away all the setup and complications. [Sauce Labs](https://saucelabs.com/) allows you to run tests on pretty much any browser and OS-combination that you're testing may require. For a start, you can run manual tests that allow you to choose a browser/OS and a page to test, then remotely control that combination running inside a Sauce Labs virtual machine.
+What you need is a professional tool that abstracts away all the setup and complications. [Sauce Labs](https://saucelabs.com/) allows you to run tests on pretty much any browser and OS-combination that you're testing may require. For a start, you can run manual tests that allow you to choose a browser/OS and a page to test, then remotely control that combination running inside a Sauce Labs virtual machine. If you haven't already done so, sign up for the [Mozilla/Sauce Labs extended trial offer](#).
 
 This is useful for isolated testing needs — see [Using Sauce Labs to speed up browser testing](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Cross_browser_testing/Automated_testing#Using_Sauce_Labs_to_speed_up_browser_testing) for setup and manual testing information. You might for example be trying to isolate a tricky bug in a certain browser/OS-combination that you don't have available in your local environment — Sauce Labs can give you what you need.
 
