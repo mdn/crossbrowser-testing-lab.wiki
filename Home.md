@@ -2,9 +2,7 @@
 
 At Mozilla, we are concerned about cross-browser compatibility — we [want the Web to work for everyone](https://hacks.mozilla.org/2016/07/make-the-web-work-for-everyone/)! To facilitate this, we have written a beginner's learning module on [cross-browser testing](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Cross_browser_testing), which provides a general guide explaining all the basics you'll need to know.
 
-The more experienced developers among you, however, will appreciate a fast-track guide to getting set up with the tools you'll want to use to carry out effective cross-browser testing. This means using automated testing, which is made much easier when you use a dedicated tool like that provided by our partners, [Sauce Labs](https://saucelabs.com/).
-
-If you haven't already done so, sign up for the [Mozilla/Sauce Labs extended trial offer](#).
+The more experienced developers among you, however, will appreciate a fast-track guide to getting set up with the tools you'll want to use to carry out effective cross-browser testing. This means using automated testing, which is made much easier when you use a dedicated tool like [Sauce Labs](https://saucelabs.com/).
 
 This document provides guidance and links to further information on:
 
@@ -39,7 +37,7 @@ Finally, there are many operations you'll want to perform on your codebase to ch
 
 It is possible to set up your own manual testing facilities for a number of browsers and devices (see [Putting together a testing lab](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Cross_browser_testing/Testing_strategies#Putting_together_a_testing_lab)), but especially as the number of browser and device combinations increases, this becomes time consuming and difficult to scale.
 
-What you need is a professional tool that abstracts away all the setup and complications. [Sauce Labs](https://saucelabs.com/) allows you to run tests on pretty much any browser and OS-combination that your testing may require. For a start, you can run manual tests that allow you to choose a browser/OS and a page to test, then remotely control that combination running inside a SauceLabs virtual machine. If you haven't already done so, sign up for the [Mozilla/Sauce Labs extended trial offer](#).
+What you need is a professional tool that abstracts away all the setup and complications. [Sauce Labs](https://saucelabs.com/) allows you to run tests on pretty much any browser and OS-combination that your testing may require. For a start, you can run manual tests that allow you to choose a browser/OS and a page to test, then remotely control that combination running inside a SauceLabs virtual machine.
 
 This is useful for isolated testing needs — see [Using Sauce Labs to speed up browser testing](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Cross_browser_testing/Automated_testing#Using_Sauce_Labs_to_speed_up_browser_testing) for setup and manual testing information. You might for example be trying to isolate a tricky bug in a certain browser/OS-combination that you don't have available in your local environment — Sauce Labs can give you what you need.
 
@@ -55,7 +53,6 @@ Of course, you might want to make different choices:
 
 * A different Operating system, or programming language/framework to write and run the tests in (see [Platforms Supported by Selenium](http://www.seleniumhq.org/about/platforms.jsp)).
 * A different testing tool altogether, like [Cucumber](https://cucumber.io/).
-
 
 ## Run automated tests across multiple browsers in parallel on Sauce Labs
 
